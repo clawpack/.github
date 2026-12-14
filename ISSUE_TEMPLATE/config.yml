@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Usage questions (claw-users)
+    url: https://groups.google.com/g/claw-users
+    about: Questions about using Clawpack, setting up a problem, or interpreting output.
+  - name: Documentation issues
+    url: https://github.com/clawpack/doc/issues
+    about: Problems with clawpack.org or the documentation sources.

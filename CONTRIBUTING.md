@@ -1,5 +1,7 @@
 # Contributing to Clawpack
 
+Thanks for contributing. Start with the [Developers' Guide](https://www.clawpack.org/developers.html), which covers setting up a development install, running the tests, and preparing pull requests. All participation is covered by our [Code of Conduct](https://github.com/clawpack/.github/blob/main/CODE_OF_CONDUCT.md). For anything substantial or backward-incompatible, open an issue or ask on the [claw-dev group](https://groups.google.com/g/claw-dev) before you start.
+
 ## Contributing with AI assistance
 
 Clawpack welcomes AI-assisted contributions under our [AI policy](https://github.com/clawpack/clawpack/blob/master/AI_POLICY.md). Before opening an issue or PR that used AI tools:
